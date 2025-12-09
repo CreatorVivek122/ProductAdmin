@@ -1,0 +1,11 @@
+div{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.products{
+
+    border: 1px solid black; 
+    width: 500px;
+    margin: 20px;
+}
